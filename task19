@@ -1,0 +1,28 @@
+package taskoop3;
+
+import java.util.Scanner;
+
+public class Task19 {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        // Read binary inputs as strings
+        System.out.print("Input first binary number: ");
+        String binary1 = input.next();
+
+        System.out.print("Input second binary number: ");
+        String binary2 = input.next();
+
+        // Convert binary strings (base-2) to decimal integers
+        int num1 = Integer.parseInt(binary1, 2);
+        int num2 = Integer.parseInt(binary2, 2);
+
+        // Add the numbers
+        int sum = num1 + num2;
+
+        // Convert sum back to binary string and print
+        System.out.println("Sum of two binary numbers: " + Integer.toBinaryString(sum));
+
+        input.close();
+    }
+}
