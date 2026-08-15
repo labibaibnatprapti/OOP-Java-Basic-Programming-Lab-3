@@ -1,0 +1,21 @@
+package taskoop3;
+
+import java.util.Scanner;
+
+public class task21 {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        // Prompt user for decimal input
+        System.out.print("Input a Decimal Number: ");
+        int decimal = input.nextInt();
+
+        // Convert the decimal integer to an octal string
+        String octal = Integer.toOctalString(decimal);
+
+        // Print the result
+        System.out.println("Octal number is: " + octal);
+
+        input.close();
+    }
+}
