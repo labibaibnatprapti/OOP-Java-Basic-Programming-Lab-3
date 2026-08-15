@@ -1,0 +1,19 @@
+package taskoop3;
+
+import java.util.Scanner;
+
+public class task30 {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        System.out.print("Input a hexadecimal number: ");
+        String hex = input.next();
+
+        int decimal = Integer.parseInt(hex, 16);
+        String octal = Integer.toOctalString(decimal);
+
+        System.out.println("Equivalent of octal number is: " + octal);
+
+        input.close();
+    }
+}
